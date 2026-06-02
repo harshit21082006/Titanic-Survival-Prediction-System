@@ -123,7 +123,7 @@ These factors had the greatest influence on survival prediction.
 
 ### Model Comparison
 
-![Model Comparison](screenshots/model_comparision.png)
+![Model Comparison](screenshots/model_comparison.png)
 
 ### Confusion Matrix
 
