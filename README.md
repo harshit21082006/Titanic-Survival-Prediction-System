@@ -119,6 +119,22 @@ These factors had the greatest influence on survival prediction.
 
 ---
 
+## 📸 Project Screenshots
+
+### Model Comparison
+
+![Model Comparison](screenshots/model_comparison.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
+### Feature Importance
+
+![Feature Importance](screenshots/feature_importance.png)
+
+---
+
 ## 📌 Conclusion
 
 Random Forest outperformed Logistic Regression and KNN, making it the most effective model for Titanic survival prediction. Feature analysis revealed that gender, fare, and age were the strongest predictors of survival.
